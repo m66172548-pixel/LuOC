@@ -1,7 +1,7 @@
 function love.conf(t)
     local major = love.getVersion()
 
-    t.window.title = "PyOC"
+    t.window.title = "LuOC"
     t.window.resizable = true
     t.window.fullscreen = false
     t.window.vsync = 1
