@@ -1,4 +1,5 @@
 local utf8 = require("utf8")
+require("commands")
 
 function love.load()
     history = { "hello! wis is LuOC." } -- Приветствие сразу как первая строка в истории
@@ -61,15 +62,3 @@ function love.draw()
 
     love.graphics.pop(HMS)
 end
-function checkInput(str)
-    if str == "?" then
-        table.insert(history, "command: Clock,OC,Clear")
-    elseif str == "Clock" then
-        table.insert(history, "Time: " .. os.date("%H:%M:%S"))
-    elseif str == "OC" then
-        table.insert(history, "OC:LuOC version:0.9")
-  elseif str == "clear" then
-      table.insert(history, "error 1")
-        else history = {"hello!whis is LuOC."}
-            end
-            end
